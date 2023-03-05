@@ -40,23 +40,6 @@ vwlbxtract <directory>
 
 This script will look for a file with VWLB extension inside <directory>/bin and it will create the <directory>/markers.json file with the scoreboards markers.
 
-## Vwlbxtract
-This script extracts the labels of the Director score from the VWLB file.
-
-**Usage:**
-```
-vwlbxtract <directory>
-```
-
-* directory: The directory where the contents have been extracted by Riffxtract.
-
-**Example:**
-```
-./vwlbxtract TOUR
-```
-
-This script will look for a file with VWLB extension inside <directory>/bin and it will create the <directory>/markers.json file with the scoreboards markers.
-
 ## Fmapxtract
 This script extracts the font map information from the Fmap file.
 
@@ -66,6 +49,11 @@ fmapxtract <directory>
 ```
 
 * directory: The directory where the contents have been extracted by Riffxtract.
+
+**Example:**
+```
+./fmapxtract TOUR
+```
 
 This script will look for a file with Fmap extension inside <directory>/bin and it will create the <directory>/fonts.json file with the fonts map information.
 
@@ -82,7 +70,7 @@ casxtract [pc|mac] <directory>
 
 **Example:**
 ```
-./bitd2bmp TOUR/cas/1 20.BITD
+./casxtract mac TOUR
 ```
 
 This script will extract the basic casting elements information from the following files:
